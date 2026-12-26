@@ -162,12 +162,6 @@ goal: Full-Stack Developer
   </tr>
 </table>
 
-### 🎬 CareMate: the full demo
-
-An 18-second recording of the live app: the welcome screen, logging in, the dashboard, the medications list and the health report.
-
-https://github.com/user-attachments/assets/f5f141a0-0cdc-41ac-8c8e-1e4dcb5ed41c
-
 ---
 
 ## 🧰 Technical Skills
