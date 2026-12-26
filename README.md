@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f5c518,100:e63946&height=220&section=header&text=Mohamed%20Haytham&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Computer%20Science%20Student%20%7C%20Front-End%20Developer%20%7C%20React.js%20Enthusiast%20%7C%20Future%20Full-Stack%20Developer&descAlignY=56&descSize=14" alt="Mohamed Haytham" width="100%" />
+<img src="https://raw.githubusercontent.com/MohamedHaytham2/MohamedHaytham2/main/assets/header.png" alt="Mohamed Haytham | Computer Science Student, Front-End Developer, React.js Enthusiast, Future Full-Stack Developer" width="100%" />
 
 <a href="https://github.com/MohamedHaytham2"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=f5c518&center=true&vCenter=true&width=900&lines=Computer+Science+Student+%7C+Front-End+Developer;React.js+Enthusiast+%7C+Future+Full-Stack+Developer" alt="Computer Science Student | Front-End Developer | React.js Enthusiast | Future Full-Stack Developer" /></a>
 
