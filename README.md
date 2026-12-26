@@ -101,7 +101,7 @@ goal: Full-Stack Developer
   <tr>
 <td width="50%" valign="top">
       <h3>🩺 <a href="https://github.com/MohamedHaytham2/caremate">CareMate</a></h3>
-      <img src="https://raw.githubusercontent.com/MohamedHaytham2/MohamedHaytham2/main/assets/shots/caremate-motion.gif" alt="The CareMate welcome screen with the CareMate mark above the line Your Health, Our Priority and a Get Started button, then the real sign-in screen after pressing it" width="100%" />
+      <img src="https://raw.githubusercontent.com/MohamedHaytham2/MohamedHaytham2/main/assets/shots/caremate-demo.gif" alt="The CareMate welcome screen, the sign-in form filling in, the dashboard with the daily overview and today's reminders, the medications list and the health report" width="100%" />
       <p>Health PWA for medications, appointments, blood pressure and sugar readings, plus an SOS button. Real accounts: sign up, log in, and your records are saved on the server so they come back on any device. Bilingual Arabic and English with RTL layout, spoken replies through the Web Speech API, and an AI-powered assistant behind a small Node server. It installs from Chrome.</p>
       <p><a href="https://caremate-eight.vercel.app"><img src="https://img.shields.io/badge/LIVE-caremate--eight.vercel.app-22d3ee?style=flat-square&logo=vercel&logoColor=0d1117&labelColor=0d1117" alt="Live site" /></a></p>
       <p><img src="https://img.shields.io/badge/React-61dafb?style=flat-square&logo=react&logoColor=0d1117&labelColor=0d1117" /> <img src="https://img.shields.io/badge/Vite-646cff?style=flat-square&logo=vite&logoColor=white&labelColor=0d1117" /> <img src="https://img.shields.io/badge/Tailwind-06b6d4?style=flat-square&logo=tailwindcss&logoColor=white&labelColor=0d1117" /> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white&labelColor=0d1117" /></p>
@@ -161,6 +161,12 @@ goal: Full-Stack Developer
     </td>
   </tr>
 </table>
+
+### 🎬 CareMate: the full demo
+
+An 18-second recording of the live app: the welcome screen, logging in, the dashboard, the medications list and the health report.
+
+https://github.com/user-attachments/assets/f5f141a0-0cdc-41ac-8c8e-1e4dcb5ed41c
 
 ---
 
