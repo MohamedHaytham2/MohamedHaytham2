@@ -156,14 +156,14 @@ goal: Full-Stack Developer
 
 <p align="center">
 
-**Problem Solving** / حل المشكلات<br />
-**Fast Learner** / سريع التعلم<br />
-**Creative Thinking** / التفكير الإبداعي<br />
-**Teamwork** / العمل الجماعي<br />
-**Time Management** / إدارة الوقت<br />
-**Self-Motivated** / التعلم والتطوير الذاتي<br />
-**Attention to Detail** / الاهتمام بالتفاصيل<br />
-**Adaptability** / القدرة على التكيف
+**Problem Solving**<br />
+**Fast Learner**<br />
+**Creative Thinking**<br />
+**Teamwork**<br />
+**Time Management**<br />
+**Self-Motivated**<br />
+**Attention to Detail**<br />
+**Adaptability**
 
 </p>
 
