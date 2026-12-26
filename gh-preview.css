@@ -1,0 +1,13 @@
+@font-face{font-family:'EmojiPreview';src:url(https://cdn.jsdelivr.net/npm/@fontsource/noto-color-emoji@5.0.20/files/noto-color-emoji-emoji-400-normal.woff2) format('woff2');font-display:block}
+*{box-sizing:border-box}
+body{margin:0;background:#0d1117;color:#e6edf3;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,'EmojiPreview',sans-serif;font-size:16px;line-height:1.5}
+.md{max-width:1012px;margin:0 auto;padding:24px}
+h2{font-size:1.5em;font-weight:600;margin:24px 0 16px;padding-bottom:.3em;border-bottom:1px solid #30363d}
+h3{font-size:1.25em;font-weight:600;margin:24px 0 16px}
+a{color:#4493f8;text-decoration:none}
+p{margin:0 0 16px}
+img{max-width:100%;border-style:none;vertical-align:middle}
+table{border-collapse:collapse;width:100%;display:table}
+td{vertical-align:top;padding:6px 10px 6px 0}
+hr{border:0;border-top:1px solid #30363d;margin:24px 0}
+code{background:#161b22;padding:.2em .4em;border-radius:6px;font-size:85%}
