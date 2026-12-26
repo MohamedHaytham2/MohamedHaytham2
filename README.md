@@ -1,4 +1,8 @@
 <p align="center">
+  <a href="https://mohamedhaytham2.github.io/"><img src="https://img.shields.io/badge/MY_PORTFOLIO-mohamedhaytham2.github.io-22d3ee?style=for-the-badge&labelColor=1e3a8a" alt="My portfolio site" /></a>
+</p>
+
+<p align="center">
   <img src="assets/banner-anim.svg" width="100%" alt="Mohamed Haytham - Computer Science and Engineering Student | Front-End Developer" />
 </p>
 
