@@ -133,8 +133,8 @@ goal: Full-Stack Developer
   <tr>
 <td width="50%" valign="top">
       <h3>🪪 <a href="https://github.com/MohamedHaytham2/FT-WEB-101-Task1-225112465">Profile Page</a></h3>
-      <img src="https://raw.githubusercontent.com/MohamedHaytham2/MohamedHaytham2/main/assets/shots/profile-page.png" alt="Profile page live site" width="100%" />
-      <p>Field-training task 1: a one-page personal profile with a nav bar, a hero, an about section with a photo, interest cards that lift on hover, and a light/dark theme toggle.</p>
+      <img src="https://raw.githubusercontent.com/MohamedHaytham2/MohamedHaytham2/main/assets/profile-page-motion.gif" alt="The profile page in motion: the name arrives letter by letter in the hero, the interest cards reveal as the page scrolls, the social icons show their names on hover, and the theme switches to dark mode" width="100%" />
+      <p>Field-training task 1: a one-page personal profile with a nav bar, a hero, an about section with a photo, interest cards that lift on hover, a light/dark theme toggle that remembers your choice, brand-icon social links, and a motion pass that reveals the page as you scroll, all of it switched off by reduced motion. The recording above is the live site.</p>
       <p><a href="https://mohamedhaytham2.github.io/FT-WEB-101-Task1-225112465/"><img src="https://img.shields.io/badge/LIVE-GitHub_Pages-22d3ee?style=flat-square&logo=githubpages&logoColor=0d1117&labelColor=0d1117" alt="Live site" /></a></p>
       <p><img src="https://img.shields.io/badge/HTML-e34f26?style=flat-square&logo=html5&logoColor=white&labelColor=0d1117" /> <img src="https://img.shields.io/badge/CSS-1572b6?style=flat-square&logo=css3&logoColor=white&labelColor=0d1117" /> <img src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=0d1117&labelColor=0d1117" /></p>
     </td>
