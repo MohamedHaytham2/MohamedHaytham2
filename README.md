@@ -101,8 +101,8 @@ goal: Full-Stack Developer
   <tr>
 <td width="50%" valign="top">
       <h3>🩺 <a href="https://github.com/MohamedHaytham2/caremate">CareMate</a></h3>
-      <img src="https://raw.githubusercontent.com/MohamedHaytham2/MohamedHaytham2/main/assets/shots/caremate.png" alt="CareMate live app" width="100%" />
-      <p>Health PWA for medications, appointments, blood pressure and sugar readings, plus an SOS button. Bilingual Arabic and English with RTL layout, spoken replies through the Web Speech API, and an AI-powered assistant behind a small Node server. Data stays in the browser, it installs from Chrome, and it ships with a Dockerfile.</p>
+      <img src="https://raw.githubusercontent.com/MohamedHaytham2/MohamedHaytham2/main/assets/shots/caremate-app.png" alt="The CareMate welcome screen: the CareMate mark above the line Your Health, Our Priority and a Get Started button" width="100%" />
+      <p>Health PWA for medications, appointments, blood pressure and sugar readings, plus an SOS button. Real accounts: sign up, log in, and your records are saved on the server so they come back on any device. Bilingual Arabic and English with RTL layout, spoken replies through the Web Speech API, and an AI-powered assistant behind a small Node server. It installs from Chrome.</p>
       <p><a href="https://caremate-eight.vercel.app"><img src="https://img.shields.io/badge/LIVE-caremate--eight.vercel.app-22d3ee?style=flat-square&logo=vercel&logoColor=0d1117&labelColor=0d1117" alt="Live site" /></a></p>
       <p><img src="https://img.shields.io/badge/React-61dafb?style=flat-square&logo=react&logoColor=0d1117&labelColor=0d1117" /> <img src="https://img.shields.io/badge/Vite-646cff?style=flat-square&logo=vite&logoColor=white&labelColor=0d1117" /> <img src="https://img.shields.io/badge/Tailwind-06b6d4?style=flat-square&logo=tailwindcss&logoColor=white&labelColor=0d1117" /> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white&labelColor=0d1117" /></p>
     </td>
