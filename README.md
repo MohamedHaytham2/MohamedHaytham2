@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f5c518,100:e63946&height=220&section=header&text=Mohamed%20Haytham&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Front-End%20Developer%20%C2%B7%20React%20%2B%20Vite&descAlignY=56&descSize=18" alt="Mohamed Haytham" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f5c518,100:e63946&height=220&section=header&text=Mohamed%20Haytham&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Computer%20Science%20Student%20%7C%20Front-End%20Developer%20%7C%20React.js%20Enthusiast%20%7C%20Future%20Full-Stack%20Developer&descAlignY=56&descSize=14" alt="Mohamed Haytham" width="100%" />
 
-<a href="https://github.com/MohamedHaytham2"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=f5c518&center=true&vCenter=true&width=620&lines=Front-End+Developer+%7C+React+%2B+Vite;Computer+Science+%26+Engineering+Student;Building+CareMate%2C+a+health+PWA;Learning+Angular+next" alt="Front-End Developer | React + Vite" /></a>
+<a href="https://github.com/MohamedHaytham2"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=f5c518&center=true&vCenter=true&width=900&lines=Computer+Science+Student+%7C+Front-End+Developer;React.js+Enthusiast+%7C+Future+Full-Stack+Developer" alt="Computer Science Student | Front-End Developer | React.js Enthusiast | Future Full-Stack Developer" /></a>
 
 <br />
 
@@ -16,39 +16,46 @@
 
 ## About me
 
-- 🎓 Computer Science & Engineering student at **New Mansoura University**, Egypt.
-- 💻 Front-end developer: I build interfaces with **React**, **Vite** and **Tailwind CSS**.
-- 🩺 Currently building **CareMate**, a health PWA for medications, appointments, blood pressure and sugar readings, and an SOS button, with a Node server and the Gemini API behind its assistant.
-- 🌱 Learning **Angular** next.
+- 🎓 Computer Science student at the **Faculty of Computer Science & Engineering, New Mansoura University**, Egypt.
+- 💻 Front-end developer: I build responsive interfaces with **React.js**, **JavaScript**, **Vite** and **Tailwind CSS**.
+- 🚀 Working toward full-stack, with the basics of **Node.js** already in hand.
+- 🎨 I care about clean UI and UX, and about pages that hold up on a phone as well as on a laptop.
 - 📫 You can reach me on [GitHub](https://github.com/MohamedHaytham2).
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:f5c518,50:b8860b,100:e63946&height=3" width="100%" alt="" />
 
-## Tech stack
+## Technical Skills
 
 <div align="center">
 
-**Front-End**
+**Front-End Development**
 
-<img src="https://img.shields.io/badge/HTML5-f5c518?style=for-the-badge&logo=html5&logoColor=0d1117&labelColor=0d1117" alt="HTML5" />
-<img src="https://img.shields.io/badge/CSS3-f5c518?style=for-the-badge&logo=css3&logoColor=0d1117&labelColor=0d1117" alt="CSS3" />
+<img src="https://img.shields.io/badge/React.js-f5c518?style=for-the-badge&logo=react&logoColor=0d1117&labelColor=0d1117" alt="React.js" />
 <img src="https://img.shields.io/badge/JavaScript-f5c518?style=for-the-badge&logo=javascript&logoColor=0d1117&labelColor=0d1117" alt="JavaScript" />
-<img src="https://img.shields.io/badge/React-f5c518?style=for-the-badge&logo=react&logoColor=0d1117&labelColor=0d1117" alt="React" />
-<img src="https://img.shields.io/badge/Vite-f5c518?style=for-the-badge&logo=vite&logoColor=0d1117&labelColor=0d1117" alt="Vite" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-f5c518?style=for-the-badge&logo=tailwindcss&logoColor=0d1117&labelColor=0d1117" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/HTML5_%26_CSS3-f5c518?style=for-the-badge&logo=html5&logoColor=0d1117&labelColor=0d1117" alt="HTML5_%26_CSS3" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-f5c518?style=for-the-badge&logo=tailwindcss&logoColor=0d1117&labelColor=0d1117" alt="Tailwind_CSS" />
+<img src="https://img.shields.io/badge/Responsive_Web_Design-b8860b?style=for-the-badge&labelColor=0d1117" alt="Responsive_Web_Design" />
+<img src="https://img.shields.io/badge/UI%2FUX_Design-b8860b?style=for-the-badge&labelColor=0d1117" alt="UI%2FUX_Design" />
+<img src="https://img.shields.io/badge/Git_%26_GitHub-b8860b?style=for-the-badge&logo=git&logoColor=white&labelColor=0d1117" alt="Git_%26_GitHub" />
+<img src="https://img.shields.io/badge/Vite-b8860b?style=for-the-badge&logo=vite&logoColor=white&labelColor=0d1117" alt="Vite" />
+<img src="https://img.shields.io/badge/Web_Application_Development-e63946?style=for-the-badge&labelColor=0d1117" alt="Web_Application_Development" />
+<img src="https://img.shields.io/badge/Progressive_Web_Apps_%28PWA%29-e63946?style=for-the-badge&labelColor=0d1117" alt="Progressive_Web_Apps_%28PWA%29" />
+<img src="https://img.shields.io/badge/Node.js_%28Basic%29-e63946?style=for-the-badge&logo=nodedotjs&logoColor=white&labelColor=0d1117" alt="Node.js_%28Basic%29" />
 
-**Back-End**
+</div>
 
-<img src="https://img.shields.io/badge/Node.js-e63946?style=for-the-badge&logo=nodedotjs&logoColor=white&labelColor=0d1117" alt="Node.js" />
-<img src="https://img.shields.io/badge/Gemini_API-e63946?style=for-the-badge&logo=googlegemini&logoColor=white&labelColor=0d1117" alt="Gemini API" />
+## Soft Skills
 
-**Tools**
+<div align="center">
 
-<img src="https://img.shields.io/badge/Git-b8860b?style=for-the-badge&logo=git&logoColor=white&labelColor=0d1117" alt="Git" />
-<img src="https://img.shields.io/badge/GitHub-b8860b?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="GitHub" />
-<img src="https://img.shields.io/badge/Docker-b8860b?style=for-the-badge&logo=docker&logoColor=white&labelColor=0d1117" alt="Docker" />
-<img src="https://img.shields.io/badge/Arduino-b8860b?style=for-the-badge&logo=arduino&logoColor=white&labelColor=0d1117" alt="Arduino" />
-<img src="https://img.shields.io/badge/Processing-b8860b?style=for-the-badge&logo=processingfoundation&logoColor=white&labelColor=0d1117" alt="Processing" />
+**Problem Solving** / حل المشكلات<br />
+**Fast Learner** / سريع التعلم<br />
+**Creative Thinking** / التفكير الإبداعي<br />
+**Teamwork** / العمل الجماعي<br />
+**Time Management** / إدارة الوقت<br />
+**Self-Motivated** / التعلم والتطوير الذاتي<br />
+**Attention to Detail** / الاهتمام بالتفاصيل<br />
+**Adaptability** / القدرة على التكيف
 
 </div>
 
