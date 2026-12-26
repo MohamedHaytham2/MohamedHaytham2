@@ -44,6 +44,24 @@
 
 </div>
 
+## Tech Stack
+
+<div align="center">
+
+**Front-End**
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,vite,tailwind&theme=dark&perline=6" alt="Front-End: HTML, CSS, JavaScript, React, Vite, Tailwind CSS" />
+
+**Back-End**
+
+<img src="https://skillicons.dev/icons?i=nodejs&theme=dark" alt="Back-End: Node.js" />
+
+**Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,arduino,processing&theme=dark&perline=5" alt="Tools: Git, GitHub, Docker, Arduino, Processing" />
+
+</div>
+
 ## Soft Skills
 
 <div align="center">
