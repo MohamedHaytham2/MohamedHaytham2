@@ -174,6 +174,9 @@ goal: Full-Stack Developer
 <p align="center">
   <a href="https://github.com/MohamedHaytham2"><img src="https://img.shields.io/badge/GitHub-1e3a8a?style=for-the-badge&logo=github&logoColor=22d3ee" alt="GitHub" /></a>
   <a href="https://github.com/MohamedHaytham2?tab=repositories"><img src="https://img.shields.io/badge/Repositories-1e3a8a?style=for-the-badge&logo=github&logoColor=22d3ee" alt="Repositories" /></a>
+  <a href="https://www.instagram.com/mohamed.haitham_1/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.facebook.com/mohamed.haitham1.7"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+  <a href="mailto:mohamed.haitham2077@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Email" /></a>
   <img src="https://img.shields.io/badge/Location-Egypt-1e3a8a?style=for-the-badge" alt="Egypt" />
 </p>
 
