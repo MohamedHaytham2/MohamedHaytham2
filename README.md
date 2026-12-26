@@ -107,14 +107,20 @@ goal: Full-Stack Developer
       <p><img src="https://img.shields.io/badge/React-61dafb?style=flat-square&logo=react&logoColor=0d1117&labelColor=0d1117" /> <img src="https://img.shields.io/badge/Vite-646cff?style=flat-square&logo=vite&logoColor=white&labelColor=0d1117" /> <img src="https://img.shields.io/badge/Tailwind-06b6d4?style=flat-square&logo=tailwindcss&logoColor=white&labelColor=0d1117" /> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white&labelColor=0d1117" /></p>
     </td>
 <td width="50%" valign="top">
+      <h3>📚 Kotobi</h3>
+      <img src="https://raw.githubusercontent.com/MohamedHaytham2/MohamedHaytham2/main/assets/shots/kotobi-walkthrough.gif" alt="The Kotobi bookstore in motion: the Arabic sign-in screen, then the storefront with its search, category filter and book cards, and the cart with a book added" width="100%" />
+      <p>A bookstore built with PHP and MySQL: a right-to-left Arabic storefront with search by book name or author and a category filter, book cards with the price in EGP and buy or borrow buttons, and an admin side that approves or rejects purchase and borrow requests, tracks due dates, and adds or edits the books.</p>
+      <p><img src="https://img.shields.io/badge/PHP-777bb4?style=flat-square&logo=php&logoColor=white&labelColor=0d1117" alt="PHP" /> <img src="https://img.shields.io/badge/MySQL-4479a1?style=flat-square&logo=mysql&logoColor=white&labelColor=0d1117" alt="MySQL" /> <img src="https://img.shields.io/badge/HTML-e34f26?style=flat-square&logo=html5&logoColor=white&labelColor=0d1117" alt="HTML" /> <img src="https://img.shields.io/badge/CSS-1572b6?style=flat-square&logo=css3&logoColor=white&labelColor=0d1117" alt="CSS" /> <img src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=0d1117&labelColor=0d1117" alt="JavaScript" /> <img src="https://img.shields.io/badge/RTL_layout-8b5cf6?style=flat-square&labelColor=0d1117" alt="RTL layout" /></p>
+    </td>
+  </tr>
+  <tr>
+<td width="50%" valign="top">
       <h3>📡 <a href="https://github.com/MohamedHaytham2/radar-presentation">Ultrasonic Radar</a></h3>
       <img src="https://raw.githubusercontent.com/MohamedHaytham2/MohamedHaytham2/main/assets/shots/radar-motion-dark.gif" alt="The radar slide deck moving from its Arabic title slide to the first content slide, over the animated radar sweep" width="100%" />
       <p>An interactive Arabic slide deck for an Arduino + Processing radar project: animated slides, the wiring diagram, and photos of the build from every angle.</p>
       <p><a href="https://mohamedhaytham2.github.io/radar-presentation/"><img src="https://img.shields.io/badge/LIVE-GitHub_Pages-22d3ee?style=flat-square&logo=githubpages&logoColor=0d1117&labelColor=0d1117" alt="Live site" /></a></p>
       <p><img src="https://img.shields.io/badge/HTML-e34f26?style=flat-square&logo=html5&logoColor=white&labelColor=0d1117" /> <img src="https://img.shields.io/badge/CSS-1572b6?style=flat-square&logo=css3&logoColor=white&labelColor=0d1117" /> <img src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=0d1117&labelColor=0d1117" /> <img src="https://img.shields.io/badge/Arduino-00979d?style=flat-square&logo=arduino&logoColor=white&labelColor=0d1117" /> <img src="https://img.shields.io/badge/Processing-006699?style=flat-square&logo=processingfoundation&logoColor=white&labelColor=0d1117" /></p>
     </td>
-  </tr>
-  <tr>
 <td width="50%" valign="top">
       <h3>🔥 <a href="https://github.com/MohamedHaytham2/jamar-restaurant">Jamar</a></h3>
       <img src="https://raw.githubusercontent.com/MohamedHaytham2/MohamedHaytham2/main/assets/shots/jamar-motion.gif" alt="The Jamar menu scrolling into view, a wood-fired pizza card lifting under the cursor, and the Pizza filter narrowing the grid to three dishes" width="100%" />
@@ -122,6 +128,8 @@ goal: Full-Stack Developer
       <p><a href="https://mohamedhaytham2.github.io/jamar-restaurant/"><img src="https://img.shields.io/badge/LIVE-jamar--restaurant-22d3ee?style=flat-square&logo=githubpages&logoColor=0d1117&labelColor=0d1117" alt="Live site" /></a></p>
       <p><img src="https://img.shields.io/badge/HTML-e34f26?style=flat-square&logo=html5&logoColor=white&labelColor=0d1117" /> <img src="https://img.shields.io/badge/CSS-1572b6?style=flat-square&logo=css3&logoColor=white&labelColor=0d1117" /> <img src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=0d1117&labelColor=0d1117" /> <img src="https://img.shields.io/badge/Responsive-0ea5e9?style=flat-square&labelColor=0d1117" /></p>
     </td>
+  </tr>
+  <tr>
 <td width="50%" valign="top">
       <h3>🌐 <a href="https://mohamedhaytham2.github.io/">Portfolio</a></h3>
       <img src="https://raw.githubusercontent.com/MohamedHaytham2/MohamedHaytham2/main/assets/shots/portfolio-walkthrough.gif" alt="The portfolio in one pass from top to bottom: the loading screen, the hero with his name and the three facts strip, About, the seven project cards with their own screenshots playing, What I do, the skills grid and the contact section" width="100%" />
@@ -129,8 +137,6 @@ goal: Full-Stack Developer
       <p><a href="https://mohamedhaytham2.github.io/"><img src="https://img.shields.io/badge/LIVE-mohamedhaytham2.github.io-22d3ee?style=flat-square&logo=githubpages&logoColor=0d1117&labelColor=0d1117" alt="Live site" /></a></p>
       <p><img src="https://img.shields.io/badge/HTML-e34f26?style=flat-square&logo=html5&logoColor=white&labelColor=0d1117" /> <img src="https://img.shields.io/badge/CSS-1572b6?style=flat-square&logo=css3&logoColor=white&labelColor=0d1117" /> <img src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=0d1117&labelColor=0d1117" /></p>
     </td>
-  </tr>
-  <tr>
 <td width="50%" valign="top">
       <h3>🪪 <a href="https://github.com/MohamedHaytham2/FT-WEB-101-Task1-225112465">Profile Page</a></h3>
       <img src="https://raw.githubusercontent.com/MohamedHaytham2/MohamedHaytham2/main/assets/shots/profile-page-motion.gif" alt="The profile page in motion: the name arrives letter by letter in the hero, the interest cards reveal as the page scrolls, and a social icon shows its name on hover" width="100%" />
@@ -138,6 +144,8 @@ goal: Full-Stack Developer
       <p><a href="https://mohamedhaytham2.github.io/FT-WEB-101-Task1-225112465/"><img src="https://img.shields.io/badge/LIVE-GitHub_Pages-22d3ee?style=flat-square&logo=githubpages&logoColor=0d1117&labelColor=0d1117" alt="Live site" /></a></p>
       <p><img src="https://img.shields.io/badge/HTML-e34f26?style=flat-square&logo=html5&logoColor=white&labelColor=0d1117" /> <img src="https://img.shields.io/badge/CSS-1572b6?style=flat-square&logo=css3&logoColor=white&labelColor=0d1117" /> <img src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=0d1117&labelColor=0d1117" /></p>
     </td>
+  </tr>
+  <tr>
 <td width="50%" valign="top">
       <h3>🛋️ <a href="https://github.com/MohamedHaytham2/miras-furniture">Nawa — Furniture &amp; Interiors</a></h3>
       <img src="https://raw.githubusercontent.com/MohamedHaytham2/MohamedHaytham2/main/assets/shots/nawa-motion.gif" alt="The Nawa product grid, with the best-selling green sofa card lifting under the cursor and the Sofas filter highlighted" width="100%" />
@@ -145,19 +153,11 @@ goal: Full-Stack Developer
       <p><a href="https://mohamedhaytham2.github.io/miras-furniture/"><img src="https://img.shields.io/badge/LIVE-Nawa-22d3ee?style=flat-square&logo=githubpages&logoColor=0d1117&labelColor=0d1117" alt="Live site" /></a></p>
       <p><img src="https://img.shields.io/badge/HTML-e34f26?style=flat-square&logo=html5&logoColor=white&labelColor=0d1117" /> <img src="https://img.shields.io/badge/CSS-1572b6?style=flat-square&logo=css3&logoColor=white&labelColor=0d1117" /> <img src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=0d1117&labelColor=0d1117" /> <img src="https://img.shields.io/badge/Responsive-0ea5e9?style=flat-square&labelColor=0d1117" /></p>
     </td>
-  </tr>
-  <tr>
 <td width="50%" valign="top">
       <h3>🎓 Student Management System</h3>
-      <img src="https://raw.githubusercontent.com/MohamedHaytham2/MohamedHaytham2/main/assets/shots/student-system-motion.gif" alt="A slow pan across the Student Management System: the STUDENT SYSTEM sign-in panel, then the dashboard with its counters and the Recent Students table" width="100%" />
+      <img src="https://raw.githubusercontent.com/MohamedHaytham2/MohamedHaytham2/main/assets/shots/student-system-walkthrough.gif" alt="The Student Management System in motion: the STUDENT SYSTEM sign-in, the dashboard counters, the student directory with search, the add-student form, sorting a column, and the department reports" width="100%" />
       <p>A C# WinForms desktop app for the Faculty of Computer Science and Engineering at New Mansoura University: a login, a dashboard with live counters, a student directory with search, edit and delete, an add-student form, a waiting list, sorting by any column, department reports that export to CSV, and an audit log of every change.</p>
       <p><img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white&labelColor=0d1117" alt="C#" /> <img src="https://img.shields.io/badge/.NET-512bd4?style=flat-square&logo=dotnet&logoColor=white&labelColor=0d1117" alt=".NET" /> <img src="https://img.shields.io/badge/WinForms-1f6feb?style=flat-square&labelColor=0d1117" alt="WinForms" /></p>
-    </td>
-<td width="50%" valign="top">
-      <h3>📚 Kotobi</h3>
-      <img src="https://raw.githubusercontent.com/MohamedHaytham2/MohamedHaytham2/main/assets/shots/kotobi-motion.gif" alt="A slow zoom into the Kotobi storefront: Arabic book cards with their prices in EGP and buy or borrow buttons" width="100%" />
-      <p>A bookstore built with PHP and MySQL: a right-to-left Arabic storefront with search by book name or author and a category filter, book cards with the price in EGP and buy or borrow buttons, and an admin side that approves or rejects purchase and borrow requests, tracks due dates, and adds or edits the books.</p>
-      <p><img src="https://img.shields.io/badge/PHP-777bb4?style=flat-square&logo=php&logoColor=white&labelColor=0d1117" alt="PHP" /> <img src="https://img.shields.io/badge/MySQL-4479a1?style=flat-square&logo=mysql&logoColor=white&labelColor=0d1117" alt="MySQL" /> <img src="https://img.shields.io/badge/HTML-e34f26?style=flat-square&logo=html5&logoColor=white&labelColor=0d1117" alt="HTML" /> <img src="https://img.shields.io/badge/CSS-1572b6?style=flat-square&logo=css3&logoColor=white&labelColor=0d1117" alt="CSS" /> <img src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=0d1117&labelColor=0d1117" alt="JavaScript" /> <img src="https://img.shields.io/badge/RTL_layout-8b5cf6?style=flat-square&labelColor=0d1117" alt="RTL layout" /></p>
     </td>
   </tr>
 </table>
