@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner-cs.png" width="100%" alt="Mohamed Haytham - Computer Science and Engineering Student | Front-End Developer" />
+  <img src="assets/banner-cs-v2.png" width="100%" alt="Mohamed Haytham - Computer Science and Engineering Student | Front-End Developer" />
 </p>
 
 <p align="center">
