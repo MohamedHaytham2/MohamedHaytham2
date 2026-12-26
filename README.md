@@ -133,7 +133,8 @@ goal: Full-Stack Developer
   <tr>
     <td width="50%" valign="top">
       <h3>🎓 Student Management System</h3>
-      <img src="https://raw.githubusercontent.com/MohamedHaytham2/MohamedHaytham2/main/assets/shots/student-manager.png" alt="Student Management System: department reports screen" width="100%" />
+      <img src="https://raw.githubusercontent.com/MohamedHaytham2/MohamedHaytham2/main/assets/shots/student-dashboard.png" alt="The Student Management System dashboard: counters for total, active, waiting-list and graduated students above the Recent Students table" width="100%" />
+      <img src="https://raw.githubusercontent.com/MohamedHaytham2/MohamedHaytham2/main/assets/shots/student-login.png" alt="The Student Management System login screen: the university header and the STUDENT SYSTEM sign-in panel" width="100%" />
       <p>A C# WinForms desktop app for the Faculty of Computer Science and Engineering at New Mansoura University: a login, a dashboard with live counters, a student directory with search, edit and delete, an add-student form, a waiting list, sorting by any column, department reports that export to CSV, and an audit log of every change.</p>
       <p><img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white&labelColor=0d1117" alt="C#" /> <img src="https://img.shields.io/badge/.NET-512bd4?style=flat-square&logo=dotnet&logoColor=white&labelColor=0d1117" alt=".NET" /> <img src="https://img.shields.io/badge/WinForms-1f6feb?style=flat-square&labelColor=0d1117" alt="WinForms" /></p>
     </td>
