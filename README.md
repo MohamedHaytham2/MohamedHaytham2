@@ -86,7 +86,7 @@ goal: Full-Stack Developer
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/MohamedHaytham2/MohamedHaytham2/main/assets/languages.png" alt="Languages: JavaScript 78.3%, CSS 15.1%, HTML 6.4%, Dockerfile 0.2%" width="85%" />
+  <img src="https://raw.githubusercontent.com/MohamedHaytham2/MohamedHaytham2/main/assets/languages-blue.png" alt="Languages: JavaScript 78.3%, CSS 15.1%, HTML 6.4%, Dockerfile 0.2%" width="85%" />
 </p>
 
 ---
