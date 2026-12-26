@@ -108,7 +108,7 @@ goal: Full-Stack Developer
     </td>
 <td width="50%" valign="top">
       <h3>📡 <a href="https://github.com/MohamedHaytham2/radar-presentation">Ultrasonic Radar</a></h3>
-      <img src="https://raw.githubusercontent.com/MohamedHaytham2/MohamedHaytham2/main/assets/shots/radar-motion.gif" alt="The radar slide deck moving from its Arabic title slide to the first content slide, over the animated radar sweep" width="100%" />
+      <img src="https://raw.githubusercontent.com/MohamedHaytham2/MohamedHaytham2/main/assets/shots/radar-motion-dark.gif" alt="The radar slide deck moving from its Arabic title slide to the first content slide, over the animated radar sweep" width="100%" />
       <p>An interactive Arabic slide deck for an Arduino + Processing radar project: animated slides, the wiring diagram, and photos of the build from every angle.</p>
       <p><a href="https://mohamedhaytham2.github.io/radar-presentation/"><img src="https://img.shields.io/badge/LIVE-GitHub_Pages-22d3ee?style=flat-square&logo=githubpages&logoColor=0d1117&labelColor=0d1117" alt="Live site" /></a></p>
       <p><img src="https://img.shields.io/badge/HTML-e34f26?style=flat-square&logo=html5&logoColor=white&labelColor=0d1117" /> <img src="https://img.shields.io/badge/CSS-1572b6?style=flat-square&logo=css3&logoColor=white&labelColor=0d1117" /> <img src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=0d1117&labelColor=0d1117" /> <img src="https://img.shields.io/badge/Arduino-00979d?style=flat-square&logo=arduino&logoColor=white&labelColor=0d1117" /> <img src="https://img.shields.io/badge/Processing-006699?style=flat-square&logo=processingfoundation&logoColor=white&labelColor=0d1117" /></p>
