@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:22d3ee&height=230&section=header&text=Mohamed%20Haytham&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Computer%20Science%20Student%20%7C%20Front-End%20Developer&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="Mohamed Haytham" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:22d3ee&height=230&section=header&text=Mohamed%20Haytham&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Computer%20Science%20and%20Engineering%20Student%20%7C%20Front-End%20Developer&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="Mohamed Haytham" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/MohamedHaytham2"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=22d3ee&center=true&vCenter=true&width=700&lines=Hey%2C+I%27m+Mohamed+%F0%9F%91%8B;Computer+Science+Student+%F0%9F%8E%93;Front-End+Developer+%F0%9F%92%BB;React.js+Enthusiast+%E2%9A%9B%EF%B8%8F;Future+Full-Stack+Developer+%F0%9F%9A%80" alt="Computer Science Student | Front-End Developer | React.js Enthusiast | Future Full-Stack Developer" /></a>
+  <a href="https://github.com/MohamedHaytham2"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=22d3ee&center=true&vCenter=true&width=700&lines=Hey%2C+I%27m+Mohamed+%F0%9F%91%8B;Computer+Science+and+Engineering+Student+%F0%9F%8E%93;Front-End+Developer+%F0%9F%92%BB;React.js+Enthusiast+%E2%9A%9B%EF%B8%8F;Future+Full-Stack+Developer+%F0%9F%9A%80" alt="Computer Science and Engineering Student | Front-End Developer | React.js Enthusiast | Future Full-Stack Developer" /></a>
 </p>
 
 <p align="center">
@@ -26,7 +26,7 @@
 <tr>
 <td width="60%">
 
-I'm a **Computer Science student** at New Mansoura University in Egypt and a **front-end developer**. I build responsive interfaces with React.js, JavaScript, Vite and Tailwind CSS, and I care about clean UI and UX on every screen size.
+I'm a **Computer Science and Engineering student** at New Mansoura University in Egypt and a **front-end developer**. I build responsive interfaces with React.js, JavaScript, Vite and Tailwind CSS, and I care about clean UI and UX on every screen size.
 
 I'm working my way toward full-stack, starting with Node.js, and I keep every project here with a live demo so it can be opened and tried.
 
@@ -49,7 +49,7 @@ goal: Full-Stack Developer
 |---|---|
 | 🔭 **Currently** | Building front-end interfaces with **React.js**, **Vite** and **Tailwind CSS** |
 | 🌱 **Learning** | **Node.js** basics on the way to full-stack |
-| 🎓 **Studying** | Computer Science at **New Mansoura University** |
+| 🎓 **Studying** | Computer Science and Engineering at **New Mansoura University** |
 | 💬 **Ask me about** | React.js, JavaScript, Tailwind CSS, responsive design, UI/UX |
 
 ---
