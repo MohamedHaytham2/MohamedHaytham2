@@ -123,10 +123,10 @@ goal: Full-Stack Developer
       <p><img src="https://img.shields.io/badge/HTML-e34f26?style=flat-square&logo=html5&logoColor=white&labelColor=0d1117" /> <img src="https://img.shields.io/badge/CSS-1572b6?style=flat-square&logo=css3&logoColor=white&labelColor=0d1117" /> <img src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=0d1117&labelColor=0d1117" /></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🔁 <a href="https://github.com/MohamedHaytham2/FT-WEB-101-Task1-225112465-">Profile Page, take two</a></h3>
-      <img src="https://raw.githubusercontent.com/MohamedHaytham2/MohamedHaytham2/main/assets/shots/profile-page-v2.png" alt="Second profile page live site" width="100%" />
-      <p>The same field-training task built again from scratch in plainer HTML: sections for studies, skills and hobbies, a contact form, and a dark-mode toggle.</p>
-      <p><a href="https://mohamedhaytham2.github.io/FT-WEB-101-Task1-225112465-/"><img src="https://img.shields.io/badge/LIVE-GitHub_Pages-22d3ee?style=flat-square&logo=githubpages&logoColor=0d1117&labelColor=0d1117" alt="Live site" /></a></p>
+      <h3>🌐 <a href="https://mohamedhaytham2.github.io/">Portfolio</a></h3>
+      <img src="https://raw.githubusercontent.com/MohamedHaytham2/MohamedHaytham2/main/assets/shots/portfolio.png" alt="Mohamed Haytham portfolio site" width="100%" />
+      <p>My personal portfolio: one page with an about section, what I do, four live projects with screenshots, my full skill set, my education, and every way to reach me. Built from scratch with HTML, CSS and JavaScript.</p>
+      <p><a href="https://mohamedhaytham2.github.io/"><img src="https://img.shields.io/badge/LIVE-mohamedhaytham2.github.io-22d3ee?style=flat-square&logo=githubpages&logoColor=0d1117&labelColor=0d1117" alt="Live site" /></a></p>
       <p><img src="https://img.shields.io/badge/HTML-e34f26?style=flat-square&logo=html5&logoColor=white&labelColor=0d1117" /> <img src="https://img.shields.io/badge/CSS-1572b6?style=flat-square&logo=css3&logoColor=white&labelColor=0d1117" /> <img src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=0d1117&labelColor=0d1117" /></p>
     </td>
   </tr>
