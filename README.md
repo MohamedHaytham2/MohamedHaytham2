@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:22d3ee&height=230&section=header&text=Mohamed%20Haytham&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Computer%20Science%20and%20Engineering%20Student%20%7C%20Front-End%20Developer&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="Mohamed Haytham" />
+  <img src="assets/banner-cs.png" width="100%" alt="Mohamed Haytham - Computer Science and Engineering Student | Front-End Developer" />
 </p>
 
 <p align="center">
