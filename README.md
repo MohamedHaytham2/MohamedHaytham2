@@ -99,14 +99,14 @@ goal: Full-Stack Developer
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+<td width="50%" valign="top">
       <h3>🩺 <a href="https://github.com/MohamedHaytham2/caremate">CareMate</a></h3>
       <img src="https://raw.githubusercontent.com/MohamedHaytham2/MohamedHaytham2/main/assets/shots/caremate.png" alt="CareMate live app" width="100%" />
       <p>Health PWA for medications, appointments, blood pressure and sugar readings, plus an SOS button. Bilingual Arabic and English with RTL layout, spoken replies through the Web Speech API, and an AI-powered assistant behind a small Node server. Data stays in the browser, it installs from Chrome, and it ships with a Dockerfile.</p>
       <p><a href="https://caremate-eight.vercel.app"><img src="https://img.shields.io/badge/LIVE-caremate--eight.vercel.app-22d3ee?style=flat-square&logo=vercel&logoColor=0d1117&labelColor=0d1117" alt="Live site" /></a></p>
       <p><img src="https://img.shields.io/badge/React-61dafb?style=flat-square&logo=react&logoColor=0d1117&labelColor=0d1117" /> <img src="https://img.shields.io/badge/Vite-646cff?style=flat-square&logo=vite&logoColor=white&labelColor=0d1117" /> <img src="https://img.shields.io/badge/Tailwind-06b6d4?style=flat-square&logo=tailwindcss&logoColor=white&labelColor=0d1117" /> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white&labelColor=0d1117" /></p>
     </td>
-    <td width="50%" valign="top">
+<td width="50%" valign="top">
       <h3>📡 <a href="https://github.com/MohamedHaytham2/radar-presentation">Ultrasonic Radar</a></h3>
       <img src="https://raw.githubusercontent.com/MohamedHaytham2/MohamedHaytham2/main/assets/shots/radar.png" alt="Radar presentation live site" width="100%" />
       <p>An interactive Arabic slide deck for an Arduino + Processing radar project: animated slides, the wiring diagram, and photos of the build from every angle.</p>
@@ -115,35 +115,45 @@ goal: Full-Stack Developer
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+<td width="50%" valign="top">
+      <h3>🔥 <a href="https://github.com/MohamedHaytham2/jamar-restaurant">Jamar</a></h3>
+      <img src="https://raw.githubusercontent.com/MohamedHaytham2/MohamedHaytham2/main/assets/shots/jamar.png" alt="The Jamar restaurant site: sticky nav with the Jamar mark, a hero headline reading Food straight from the fire, to your table, and a wood-fired pizza card" width="100%" />
+      <p>A wood-fired restaurant site for a grill house in Mansoura: a sticky nav, a hero slider, a menu with category filters, an item sheet with quantity, and a cart that keeps a running total. Delivery and table-reservation forms are demo-only. English, responsive, and checked from a 390px phone up.</p>
+      <p><a href="https://mohamedhaytham2.github.io/jamar-restaurant/"><img src="https://img.shields.io/badge/LIVE-jamar--restaurant-22d3ee?style=flat-square&logo=githubpages&logoColor=0d1117&labelColor=0d1117" alt="Live site" /></a></p>
+      <p><img src="https://img.shields.io/badge/HTML-e34f26?style=flat-square&logo=html5&logoColor=white&labelColor=0d1117" /> <img src="https://img.shields.io/badge/CSS-1572b6?style=flat-square&logo=css3&logoColor=white&labelColor=0d1117" /> <img src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=0d1117&labelColor=0d1117" /> <img src="https://img.shields.io/badge/Responsive-0ea5e9?style=flat-square&labelColor=0d1117" /></p>
+    </td>
+<td width="50%" valign="top">
+      <h3>🌐 <a href="https://mohamedhaytham2.github.io/">Portfolio</a></h3>
+      <img src="https://raw.githubusercontent.com/MohamedHaytham2/MohamedHaytham2/main/assets/shots/portfolio.png" alt="Mohamed Haytham portfolio site" width="100%" />
+      <p>My personal portfolio: one page with an about section, what I do, seven projects with screenshots, my full skill set, my education, and every way to reach me. Built from scratch with HTML, CSS and JavaScript.</p>
+      <p><a href="https://mohamedhaytham2.github.io/"><img src="https://img.shields.io/badge/LIVE-mohamedhaytham2.github.io-22d3ee?style=flat-square&logo=githubpages&logoColor=0d1117&labelColor=0d1117" alt="Live site" /></a></p>
+      <p><img src="https://img.shields.io/badge/HTML-e34f26?style=flat-square&logo=html5&logoColor=white&labelColor=0d1117" /> <img src="https://img.shields.io/badge/CSS-1572b6?style=flat-square&logo=css3&logoColor=white&labelColor=0d1117" /> <img src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=0d1117&labelColor=0d1117" /></p>
+    </td>
+  </tr>
+  <tr>
+<td width="50%" valign="top">
       <h3>🪪 <a href="https://github.com/MohamedHaytham2/FT-WEB-101-Task1-225112465">Profile Page</a></h3>
       <img src="https://raw.githubusercontent.com/MohamedHaytham2/MohamedHaytham2/main/assets/shots/profile-page.png" alt="Profile page live site" width="100%" />
       <p>Field-training task 1: a one-page personal profile with a nav bar, a hero, an about section with a photo, interest cards that lift on hover, and a light/dark theme toggle.</p>
       <p><a href="https://mohamedhaytham2.github.io/FT-WEB-101-Task1-225112465/"><img src="https://img.shields.io/badge/LIVE-GitHub_Pages-22d3ee?style=flat-square&logo=githubpages&logoColor=0d1117&labelColor=0d1117" alt="Live site" /></a></p>
       <p><img src="https://img.shields.io/badge/HTML-e34f26?style=flat-square&logo=html5&logoColor=white&labelColor=0d1117" /> <img src="https://img.shields.io/badge/CSS-1572b6?style=flat-square&logo=css3&logoColor=white&labelColor=0d1117" /> <img src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=0d1117&labelColor=0d1117" /></p>
     </td>
-    <td width="50%" valign="top">
-      <h3>🌐 <a href="https://mohamedhaytham2.github.io/">Portfolio</a></h3>
-      <img src="https://raw.githubusercontent.com/MohamedHaytham2/MohamedHaytham2/main/assets/shots/portfolio.png" alt="Mohamed Haytham portfolio site" width="100%" />
-      <p>My personal portfolio: one page with an about section, what I do, six projects with screenshots, my full skill set, my education, and every way to reach me. Built from scratch with HTML, CSS and JavaScript.</p>
-      <p><a href="https://mohamedhaytham2.github.io/"><img src="https://img.shields.io/badge/LIVE-mohamedhaytham2.github.io-22d3ee?style=flat-square&logo=githubpages&logoColor=0d1117&labelColor=0d1117" alt="Live site" /></a></p>
-      <p><img src="https://img.shields.io/badge/HTML-e34f26?style=flat-square&logo=html5&logoColor=white&labelColor=0d1117" /> <img src="https://img.shields.io/badge/CSS-1572b6?style=flat-square&logo=css3&logoColor=white&labelColor=0d1117" /> <img src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=0d1117&labelColor=0d1117" /></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
+<td width="50%" valign="top">
       <h3>🎓 Student Management System</h3>
       <img src="https://raw.githubusercontent.com/MohamedHaytham2/MohamedHaytham2/main/assets/shots/student-login.png" alt="The Student Management System login screen: the university header and the STUDENT SYSTEM sign-in panel" width="100%" />
       <img src="https://raw.githubusercontent.com/MohamedHaytham2/MohamedHaytham2/main/assets/shots/student-dashboard.png" alt="The Student Management System dashboard: counters for total, active, waiting-list and graduated students above the Recent Students table" width="100%" />
       <p>A C# WinForms desktop app for the Faculty of Computer Science and Engineering at New Mansoura University: a login, a dashboard with live counters, a student directory with search, edit and delete, an add-student form, a waiting list, sorting by any column, department reports that export to CSV, and an audit log of every change.</p>
       <p><img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white&labelColor=0d1117" alt="C#" /> <img src="https://img.shields.io/badge/.NET-512bd4?style=flat-square&logo=dotnet&logoColor=white&labelColor=0d1117" alt=".NET" /> <img src="https://img.shields.io/badge/WinForms-1f6feb?style=flat-square&labelColor=0d1117" alt="WinForms" /></p>
     </td>
-    <td width="50%" valign="top">
+  </tr>
+  <tr>
+<td width="50%" valign="top">
       <h3>📚 Kotobi</h3>
       <img src="https://raw.githubusercontent.com/MohamedHaytham2/MohamedHaytham2/main/assets/shots/kotobi.png" alt="Kotobi bookstore: book cards with price in EGP and buy or borrow buttons" width="100%" />
       <p>A bookstore built with PHP and MySQL: a right-to-left Arabic storefront with search by book name or author and a category filter, book cards with the price in EGP and buy or borrow buttons, and an admin side that approves or rejects purchase and borrow requests, tracks due dates, and adds or edits the books.</p>
       <p><img src="https://img.shields.io/badge/PHP-777bb4?style=flat-square&logo=php&logoColor=white&labelColor=0d1117" alt="PHP" /> <img src="https://img.shields.io/badge/MySQL-4479a1?style=flat-square&logo=mysql&logoColor=white&labelColor=0d1117" alt="MySQL" /> <img src="https://img.shields.io/badge/HTML-e34f26?style=flat-square&logo=html5&logoColor=white&labelColor=0d1117" alt="HTML" /> <img src="https://img.shields.io/badge/CSS-1572b6?style=flat-square&logo=css3&logoColor=white&labelColor=0d1117" alt="CSS" /> <img src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=0d1117&labelColor=0d1117" alt="JavaScript" /> <img src="https://img.shields.io/badge/RTL_layout-8b5cf6?style=flat-square&labelColor=0d1117" alt="RTL layout" /></p>
     </td>
+<td width="50%" valign="top"></td>
   </tr>
 </table>
 
