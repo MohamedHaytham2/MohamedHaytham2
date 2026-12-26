@@ -139,21 +139,27 @@ goal: Full-Stack Developer
       <p><img src="https://img.shields.io/badge/HTML-e34f26?style=flat-square&logo=html5&logoColor=white&labelColor=0d1117" /> <img src="https://img.shields.io/badge/CSS-1572b6?style=flat-square&logo=css3&logoColor=white&labelColor=0d1117" /> <img src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=0d1117&labelColor=0d1117" /></p>
     </td>
 <td width="50%" valign="top">
+      <h3>🛋️ <a href="https://github.com/MohamedHaytham2/miras-furniture">Miras — Furniture &amp; Interiors</a></h3>
+      <img src="https://raw.githubusercontent.com/MohamedHaytham2/MohamedHaytham2/main/assets/shots/miras.png" alt="The Miras furniture site: a navy announcement bar, the Miras wordmark, a serif headline reading Furniture that makes a house feel like yours, and a green velvet sofa with a best-seller card" width="100%" />
+      <p>A one-page furniture and interiors storefront: a hero with the collection's best-seller card, a trending-products grid with category filters, a craft story, a limited-time offer with a live countdown and email capture, a customer-reviews carousel, and a contact block with a validated form, showroom details and a drawn street map. Hand-written HTML, CSS and JavaScript with a full navy and cream design system, responsive from a 390px phone up.</p>
+      <p><a href="https://mohamedhaytham2.github.io/miras-furniture/"><img src="https://img.shields.io/badge/LIVE-miras--furniture-22d3ee?style=flat-square&logo=githubpages&logoColor=0d1117&labelColor=0d1117" alt="Live site" /></a></p>
+      <p><img src="https://img.shields.io/badge/HTML-e34f26?style=flat-square&logo=html5&logoColor=white&labelColor=0d1117" /> <img src="https://img.shields.io/badge/CSS-1572b6?style=flat-square&logo=css3&logoColor=white&labelColor=0d1117" /> <img src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=0d1117&labelColor=0d1117" /> <img src="https://img.shields.io/badge/Responsive-0ea5e9?style=flat-square&labelColor=0d1117" /></p>
+    </td>
+  </tr>
+  <tr>
+<td width="50%" valign="top">
       <h3>🎓 Student Management System</h3>
       <img src="https://raw.githubusercontent.com/MohamedHaytham2/MohamedHaytham2/main/assets/shots/student-login.png" alt="The Student Management System login screen: the university header and the STUDENT SYSTEM sign-in panel" width="100%" />
       <img src="https://raw.githubusercontent.com/MohamedHaytham2/MohamedHaytham2/main/assets/shots/student-dashboard.png" alt="The Student Management System dashboard: counters for total, active, waiting-list and graduated students above the Recent Students table" width="100%" />
       <p>A C# WinForms desktop app for the Faculty of Computer Science and Engineering at New Mansoura University: a login, a dashboard with live counters, a student directory with search, edit and delete, an add-student form, a waiting list, sorting by any column, department reports that export to CSV, and an audit log of every change.</p>
       <p><img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white&labelColor=0d1117" alt="C#" /> <img src="https://img.shields.io/badge/.NET-512bd4?style=flat-square&logo=dotnet&logoColor=white&labelColor=0d1117" alt=".NET" /> <img src="https://img.shields.io/badge/WinForms-1f6feb?style=flat-square&labelColor=0d1117" alt="WinForms" /></p>
     </td>
-  </tr>
-  <tr>
 <td width="50%" valign="top">
       <h3>📚 Kotobi</h3>
       <img src="https://raw.githubusercontent.com/MohamedHaytham2/MohamedHaytham2/main/assets/shots/kotobi.png" alt="Kotobi bookstore: book cards with price in EGP and buy or borrow buttons" width="100%" />
       <p>A bookstore built with PHP and MySQL: a right-to-left Arabic storefront with search by book name or author and a category filter, book cards with the price in EGP and buy or borrow buttons, and an admin side that approves or rejects purchase and borrow requests, tracks due dates, and adds or edits the books.</p>
       <p><img src="https://img.shields.io/badge/PHP-777bb4?style=flat-square&logo=php&logoColor=white&labelColor=0d1117" alt="PHP" /> <img src="https://img.shields.io/badge/MySQL-4479a1?style=flat-square&logo=mysql&logoColor=white&labelColor=0d1117" alt="MySQL" /> <img src="https://img.shields.io/badge/HTML-e34f26?style=flat-square&logo=html5&logoColor=white&labelColor=0d1117" alt="HTML" /> <img src="https://img.shields.io/badge/CSS-1572b6?style=flat-square&logo=css3&logoColor=white&labelColor=0d1117" alt="CSS" /> <img src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=0d1117&labelColor=0d1117" alt="JavaScript" /> <img src="https://img.shields.io/badge/RTL_layout-8b5cf6?style=flat-square&labelColor=0d1117" alt="RTL layout" /></p>
     </td>
-<td width="50%" valign="top"></td>
   </tr>
 </table>
 
